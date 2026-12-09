@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth motion-reduce:scroll-auto">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gian Andrei D. Besa | Portfolio</title>
+  <meta name="description" content="Gian Andrei Besa, second-year IT student building clean, responsive websites with a sharp eye for detail." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;800;900&family=Public+Sans:wght@400;500;700&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: { deep: "#080d20", night: "#161b2f", steel: "#34425d", aqua: "#50adb5", pale: "#f5f5f5" },
+          fontFamily: { display: ['"Archivo"', '"Helvetica Neue"', "Arial", "sans-serif"], body: ['"Public Sans"', "system-ui", "sans-serif"] }
+        }
+      }
+    };
+  </script>
+</head>
+
+<body class="bg-pale font-body text-deep antialiased">
+  <header class="sticky top-0 z-50 border-b border-steel bg-deep/95 text-pale backdrop-blur">
+    <nav class="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-x-6 gap-y-2 px-5 py-3" aria-label="Main">
+      <a href="#hero" class="flex items-center gap-3 font-display text-lg font-extrabold">
+        <span class="grid h-7 w-7 place-items-center bg-aqua text-xs font-extrabold text-deep" aria-hidden="true">bes</span>
+        BES.CODES
+      </a>
+      <ul class="flex flex-wrap gap-x-5 gap-y-1 text-sm font-medium">
+        <li><a class="hover:text-aqua" href="#hero">Home</a></li>
+        <li><a class="hover:text-aqua" href="#video">Intro</a></li>
+        <li><a class="hover:text-aqua" href="#about">About</a></li>
+        <li><a class="hover:text-aqua" href="#skills">Skills</a></li>
+        <li><a class="hover:text-aqua" href="#projects">Projects</a></li>
+        <li><a class="hover:text-aqua" href="#contact">Contact</a></li>
+        <li><a class="hover:text-aqua" href="#exhibit">Exhibit</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="scroll-mt-20 border-b border-steel bg-deep text-pale">
+      <div class="mx-auto grid max-w-6xl gap-12 px-5 py-14 md:grid-cols-12 md:items-center md:py-24">
+        <div class="order-2 md:order-1 md:col-span-7">
+          <div class="inline-flex items-center gap-2.5 border border-steel bg-night px-3.5 py-1.5 text-xs font-bold uppercase tracking-widest text-aqua">
+            <span class="h-2 w-2 bg-aqua" aria-hidden="true"></span>Hello, I'm Gian. Open to Opportunities
+          </div>
+          <h1 class="mt-5 font-display text-5xl font-black leading-[0.95] tracking-tight sm:text-7xl lg:text-[5.25rem]">
+            Gian Andrei<span class="block text-aqua">Besa</span>
+          </h1>
+          <p class="mt-6 max-w-xl text-lg leading-relaxed text-pale/80 sm:text-xl">
+            Second-year IT student. I build clean, responsive websites with a sharp eye for detail, where every color, line and space has a reason to be there.
+          </p>
+          <ul class="mt-6 flex flex-wrap gap-2 text-xs font-bold uppercase tracking-wider">
+            <li class="border border-steel bg-night px-3.5 py-1.5 text-pale">HTML</li>
+            <li class="border border-steel bg-night px-3.5 py-1.5 text-pale">Tailwind CSS</li>
+            <li class="border border-steel bg-night px-3.5 py-1.5 text-pale">CSS Grid</li>
+          </ul>
+          <div class="mt-8 flex flex-wrap items-center gap-4">
+            <a href="#contact" class="inline-block bg-aqua px-7 py-3.5 font-bold text-deep transition hover:bg-pale">Get in touch &rarr;</a>
+            <a href="#projects" class="inline-block border border-steel bg-night px-7 py-3.5 font-bold text-pale transition hover:border-aqua hover:text-aqua">View projects</a>
+          </div>
+          <dl class="mt-10 grid max-w-lg grid-cols-3 divide-x divide-steel border border-steel bg-night text-center">
+            <div class="flex flex-col-reverse p-4"><dt class="mt-1 text-xs font-medium text-pale/65">Year Level</dt><dd class="font-display text-3xl font-extrabold text-aqua">2nd</dd></div>
+            <div class="flex flex-col-reverse p-4"><dt class="mt-1 text-xs font-medium text-pale/65">Projects built</dt><dd class="font-display text-3xl font-extrabold text-aqua">3</dd></div>
+            <div class="flex flex-col-reverse p-4"><dt class="mt-1 text-xs font-medium text-pale/65">Exploring</dt><dd class="font-display text-3xl font-extrabold text-aqua">5</dd></div>
+          </dl>
+        </div>
+
+        <div class="order-1 md:order-2 md:col-span-5">
+          <div class="mx-auto max-w-sm border border-steel bg-night p-4 sm:p-5">
+            <div class="relative">
+              <div class="absolute -bottom-2.5 -right-2.5 h-full w-full bg-aqua" aria-hidden="true"></div>
+              <img src="images/portrait.jpg" alt="Portrait of Gian Andrei Besa wearing a formal navy blue suit" width="480" height="640" class="relative aspect-[4/5] w-full border border-steel bg-pale object-cover object-top" />
+            </div>
+            <dl class="mt-6 divide-y divide-steel border-t border-steel text-xs sm:text-sm">
+              <div class="flex justify-between gap-4 py-2.5"><dt class="font-bold uppercase tracking-wider text-pale/55">Loves</dt><dd class="font-medium text-pale">Clean UI &amp; responsive layouts</dd></div>
+              <div class="flex justify-between gap-4 py-2.5"><dt class="font-bold uppercase tracking-wider text-pale/55">Obsessed with</dt><dd class="font-medium text-pale">Coding, tech &amp; sharp details</dd></div>
+              <div class="flex justify-between gap-4 py-2.5"><dt class="font-bold uppercase tracking-wider text-pale/55">Always exploring</dt><dd class="font-medium text-pale">Modern web tools &amp; systems</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="video" class="scroll-mt-20 bg-night text-pale">
+      <div class="mx-auto max-w-4xl px-5 py-16">
+        <h2 class="font-display text-4xl font-extrabold sm:text-5xl">Twenty-three seconds. One hello.</h2>
+        <p class="mt-3 text-pale/70">Who I am, what I build, and a Figma UI highlight I'm proud of.</p>
+        <video class="mt-8 aspect-video w-full border border-steel bg-deep" controls preload="metadata">
+          <source src="videos/intro.mp4" type="video/mp4" />
+          Your browser does not support the video tag.
+        </video>
+      </div>
+    </section>
+
+    <section id="about" class="scroll-mt-20 mx-auto max-w-6xl px-5 py-20">
+      <div class="grid gap-12 md:grid-cols-12 md:items-start">
+        <div class="space-y-8 md:col-span-5">
+          <div>
+            <p class="text-sm font-bold uppercase tracking-widest text-steel">About me</p>
+            <h2 class="mt-2 font-display text-4xl font-extrabold sm:text-5xl">The person behind the code</h2>
+          </div>
+          <blockquote class="border-l-4 border-aqua bg-white p-6 shadow-sm">
+            <p class="font-display text-xl font-extrabold leading-snug text-deep sm:text-2xl">&ldquo;I don't play the odds, I play the man.&rdquo;</p>
+            <footer class="mt-3 text-xs font-bold uppercase tracking-wider text-steel">Harvey Specter, Suits</footer>
+          </blockquote>
+          <div class="border border-deep bg-deep p-6 text-pale">
+            <h3 class="font-display text-lg font-extrabold text-aqua">Currently into</h3>
+            <ul class="mt-4 divide-y divide-steel border-y border-steel text-sm">
+              <li class="flex items-center justify-between py-2.5"><span class="font-medium">Coding</span><span class="text-xs font-bold uppercase tracking-wider text-aqua">01</span></li>
+              <li class="flex items-center justify-between py-2.5"><span class="font-medium">Gaming</span><span class="text-xs font-bold uppercase tracking-wider text-aqua">02</span></li>
+              <li class="flex items-center justify-between py-2.5"><span class="font-medium">Developing websites</span><span class="text-xs font-bold uppercase tracking-wider text-aqua">03</span></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="md:col-span-7">
+          <div class="space-y-5 text-lg leading-relaxed text-deep/90">
+            <p class="font-display text-2xl font-extrabold leading-snug text-deep sm:text-3xl">
+              I'm a second-year IT student learning to build clean, responsive websites with HTML, CSS and Tailwind.
+            </p>
+            <p>I love the whole process: choosing the colors and layout, shooting and editing photos and videos, and turning an idea into a page that looks sharp on any screen.</p>
+            <p>Computers pulled me into tech, and I'll admit the big paycheck helped. I'm still discovering what kind of developer I want to be, but I already know my standard: if it's going to exist, it should look clean and work well.</p>
+            <p>What drives me is the same thing behind my motto: study the details, then make the right move.</p>
+          </div>
+          <dl class="mt-10 grid gap-4 border-t border-steel/30 pt-8 sm:grid-cols-3">
+            <div class="border border-steel/30 bg-white p-4"><dt class="font-display text-base font-extrabold text-deep">Clean Design</dt><dd class="mt-1 text-sm text-steel">Every color, line, and space has a clear purpose.</dd></div>
+            <div class="border border-steel/30 bg-white p-4"><dt class="font-display text-base font-extrabold text-deep">Responsive First</dt><dd class="mt-1 text-sm text-steel">Layouts built to look sharp across every screen size.</dd></div>
+            <div class="border border-steel/30 bg-white p-4"><dt class="font-display text-base font-extrabold text-deep">Detail-Driven</dt><dd class="mt-1 text-sm text-steel">Study the problem carefully before making the move.</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="scroll-mt-20 bg-deep text-pale">
+      <div class="mx-auto max-w-6xl px-5 py-20">
+        <h2 class="font-display text-4xl font-extrabold sm:text-5xl">Skills &amp; tools</h2>
+        <p class="mt-3 max-w-xl text-pale/70">The tools I work with, the creative skills I bring, and the technologies I'm looking forward to learning.</p>
+        <div class="mt-10 divide-y divide-steel border-y border-steel">
+          <div class="grid gap-3 py-6 md:grid-cols-12">
+            <h3 class="font-display text-xl font-extrabold md:col-span-4">Web development</h3>
+            <ul class="flex flex-wrap gap-2 text-sm font-medium md:col-span-8">
+              <li class="bg-aqua px-3 py-1 text-deep">HTML</li>
+              <li class="bg-aqua px-3 py-1 text-deep">CSS</li>
+              <li class="bg-aqua px-3 py-1 text-deep">Tailwind CSS</li>
+              <li class="bg-aqua px-3 py-1 text-deep">CSS Grid</li>
+              <li class="bg-aqua px-3 py-1 text-deep">Git &amp; GitHub</li>
+            </ul>
+          </div>
+          <div class="grid gap-3 py-6 md:grid-cols-12">
+            <h3 class="font-display text-xl font-extrabold md:col-span-4">Creative &amp; design</h3>
+            <ul class="flex flex-wrap gap-2 text-sm font-medium md:col-span-8">
+              <li class="border border-steel bg-night px-3 py-1">Photography</li>
+              <li class="border border-steel bg-night px-3 py-1">Video Editing</li>
+              <li class="border border-steel bg-night px-3 py-1">Web Design</li>
+            </ul>
+          </div>
+          <div class="grid gap-3 py-6 md:grid-cols-12">
+            <h3 class="font-display text-xl font-extrabold md:col-span-4">Improving my skills in</h3>
+            <ul class="flex flex-wrap gap-2 text-sm font-medium md:col-span-8">
+              <li class="border border-dashed border-aqua px-3 py-1">JavaScript</li>
+              <li class="border border-dashed border-aqua px-3 py-1">React</li>
+              <li class="border border-dashed border-aqua px-3 py-1">Node.js</li>
+              <li class="border border-dashed border-aqua px-3 py-1">MySQL</li>
+              <li class="border border-dashed border-aqua px-3 py-1">Figma</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="scroll-mt-20 mx-auto max-w-6xl px-5 py-20">
+      <p class="text-sm font-bold uppercase tracking-widest text-steel">Selected work</p>
+      <h2 class="mt-2 font-display text-4xl font-extrabold sm:text-5xl">Built clean, one project at a time.</h2>
+      <p class="mt-3 max-w-xl text-steel">
+        A collection of projects where I explore web development, interface design, and the details that make digital experiences work.
+      </p>
+      <div class="mt-10 grid gap-8 md:grid-cols-3">
+        <article class="flex flex-col border border-deep bg-night text-pale">
+          <img src="images/photo-gallery.png" alt="Screenshot of my photo gallery built with CSS Grid" width="640" height="400" loading="lazy" class="aspect-[16/10] w-full bg-steel object-cover" />
+          <div class="flex flex-1 flex-col p-6">
+            <h3 class="font-display text-2xl font-extrabold">Photo Gallery</h3>
+            <p class="mt-3 text-pale/75">
+              A responsive gallery built on CSS Grid, where photos of different sizes lock into a tidy, balanced layout on any screen. I created this project to practice organizing images while keeping the design clean and easy to navigate.
+            </p>
+            <p class="mt-auto pt-4 text-sm"><span class="font-bold text-aqua">My role:</span> Designer and developer</p>
+            <p class="mt-1 text-sm"><span class="font-bold text-aqua">Tools:</span> HTML, CSS, CSS Grid</p>
+          </div>
+        </article>
+        <article class="flex flex-col border border-deep bg-night text-pale">
+          <img src="images/business-card.png" alt="Screenshot of my HTML and CSS business card" width="640" height="400" loading="lazy" class="aspect-[16/10] w-full bg-steel object-cover" />
+          <div class="flex flex-1 flex-col p-6">
+            <h3 class="font-display text-2xl font-extrabold">Digital Business Card</h3>
+            <p class="mt-3 text-pale/75">A compact digital card with my name, role and contact details, styled in pure CSS for a clean, professional first impression.</p>
+            <p class="mt-auto pt-4 text-sm"><span class="font-bold text-aqua">My role:</span> Designer and developer</p>
+            <p class="mt-1 text-sm"><span class="font-bold text-aqua">Tools:</span> HTML, CSS</p>
+          </div>
+        </article>
+        <article class="flex flex-col border border-deep bg-night text-pale">
+          <img src="images/figma.png" alt="Screenshot of my Figma UI project" width="640" height="400" loading="lazy" class="aspect-[16/10] w-full bg-steel object-cover" />
+          <div class="flex flex-1 flex-col p-6">
+            <h3 class="font-display text-2xl font-extrabold">Figma UI</h3>
+            <p class="mt-3 text-pale/75">
+              My first interface design in Figma, where I explored layouts, visual hierarchy, and reusable UI components without writing code.
+            </p>
+            <p class="mt-auto pt-4 text-sm"><span class="font-bold text-aqua">My role:</span> UI Designer</p>
+            <p class="mt-1 text-sm"><span class="font-bold text-aqua">Tools:</span> Figma, UI Design</p>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="contact" class="scroll-mt-20 bg-night text-pale">
+      <div class="mx-auto grid max-w-6xl gap-12 px-5 py-20 md:grid-cols-12 md:items-center">
+        <div class="md:col-span-7">
+          <p class="text-sm font-bold uppercase tracking-widest text-aqua">Get in touch</p>
+          <h2 class="mt-2 font-display text-4xl font-extrabold sm:text-5xl lg:text-6xl">Let's build something</h2>
+          <p class="mt-4 max-w-lg text-lg text-pale/75">
+            Let's talk code, share ideas, and build something meaningful. Whether you have a project in mind or just want to connect, my inbox is open.
+          </p>
+          <div class="mt-8 flex flex-wrap items-center gap-4">
+            <a href="mailto:andreibesa99@gmail.com" class="inline-block bg-aqua px-7 py-3 font-bold text-deep transition hover:bg-pale">Send an email &rarr;</a>
+            <a href="https://github.com/GianAndreiBesa" target="_blank" rel="noopener" class="inline-block border border-steel bg-deep px-7 py-3 font-bold text-pale transition hover:border-aqua hover:text-aqua">GitHub &#8599;</a>
+          </div>
+        </div>
+
+        <div class="md:col-span-5">
+          <div class="border border-steel bg-deep p-6 sm:p-8">
+            <h3 class="font-display text-xl font-extrabold text-aqua">Direct details</h3>
+            <dl class="mt-6 divide-y divide-steel border-y border-steel text-sm">
+              <div class="py-3">
+                <dt class="text-xs font-bold uppercase tracking-wider text-pale/60">Email</dt>
+                <dd class="mt-1"><a href="mailto:andreibesa99@gmail.com" class="break-all font-display text-lg font-bold text-pale underline decoration-aqua decoration-2 underline-offset-4 hover:text-aqua">andreibesa99@gmail.com</a></dd>
+              </div>
+              <div class="py-3">
+                <dt class="text-xs font-bold uppercase tracking-wider text-pale/60">GitHub</dt>
+                <dd class="mt-1"><a href="https://github.com/GianAndreiBesa" target="_blank" rel="noopener" class="font-medium text-pale hover:text-aqua">github.com/GianAndreiBesa</a></dd>
+              </div>
+              <div class="py-3">
+                <dt class="text-xs font-bold uppercase tracking-wider text-pale/60">Based in</dt>
+                <dd class="mt-1 font-medium text-pale">Philippines &middot; UTC+8</dd>
+              </div>
+              <div class="py-3">
+                <dt class="text-xs font-bold uppercase tracking-wider text-pale/60">Status</dt>
+                <dd class="mt-1 flex items-center gap-2 font-medium text-pale"><span class="inline-block h-2.5 w-2.5 bg-aqua" aria-hidden="true"></span>Open to collaborations &amp; web projects</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="exhibit" class="scroll-mt-20 mx-auto max-w-6xl px-5 py-20">
+      <div class="flex flex-wrap items-end justify-between gap-4 border-b border-steel/30 pb-6">
+        <div>
+          <p class="text-sm font-bold uppercase tracking-widest text-steel">Learning beyond the classroom</p>
+          <h2 class="mt-2 font-display text-4xl font-extrabold sm:text-5xl">Beyond the screen.</h2>
+        </div>
+        <p class="border border-deep bg-deep px-4 py-1.5 text-xs font-bold uppercase tracking-wider text-aqua">3rd-Year Final Projects Exhibition &middot; Dec 7, 2026</p>
+      </div>
+
+      <div class="mt-10 grid gap-6 md:grid-cols-12">
+        <figure class="flex flex-col border border-deep bg-night p-3 text-pale md:col-span-7">
+          <img src="images/exhibit-1.jpg" alt="Me at the Third-Year Final Projects Exhibition" width="800" height="600" loading="lazy" class="min-h-[300px] w-full flex-1 bg-steel object-cover" />
+          <figcaption class="pt-3 text-sm text-pale/80"><span class="font-bold text-aqua">01 &mdash;</span> Visiting the Third-Year Final Projects Exhibition.</figcaption>
+        </figure>
+        <div class="grid gap-6 md:col-span-5">
+          <figure class="border border-deep bg-night p-3 text-pale">
+            <img src="images/display.jpg" alt="A third-year project displayed at the exhibit" width="640" height="480" loading="lazy" class="aspect-[16/10] w-full bg-steel object-cover" />
+            <figcaption class="pt-3 text-sm text-pale/80"><span class="font-bold text-aqua">02 &mdash;</span> Exploring one of the projects on display.</figcaption>
+          </figure>
+          <figure class="border border-deep bg-night p-3 text-pale">
+            <img src="images/exhibit-2.jpg" alt="My group visiting the exhibit" width="640" height="480" loading="lazy" class="aspect-[16/10] w-full bg-steel object-cover" />
+            <figcaption class="pt-3 text-sm text-pale/80"><span class="font-bold text-aqua">03 &mdash;</span> Enjoying the exhibit with my group.</figcaption>
+          </figure>
+        </div>
+      </div>
+
+      <div class="mt-12 grid gap-10 md:grid-cols-12 md:items-start">
+        <div class="space-y-4 text-lg leading-relaxed md:col-span-7">
+          <h3 class="font-display text-2xl font-extrabold">Event reflection</h3>
+          <p>Among the projects we saw during the exhibit, I enjoyed <strong class="font-bold text-deep">Log Beat</strong> the most. Our group especially enjoyed the photobooth because it was fun to experience and gave us a chance to enjoy the project together.</p>
+          <p>
+            One thing that surprised me was the amount of coding and effort behind each group's project. It made me realize how much work goes into turning an idea into something functional.
+          </p>
+          <p>Seeing how different each group's approach was inspired me for my third year, where I want to build something unique, interactive, and practical that people genuinely enjoy using.</p>
+        </div>
+        <aside class="border border-deep bg-deep p-6 text-pale sm:p-8 md:col-span-5">
+          <h3 class="font-display text-xl font-extrabold text-aqua">Key takeaways</h3>
+          <dl class="mt-5 divide-y divide-steel border-y border-steel text-sm">
+            <div class="py-3"><dt class="text-xs font-bold uppercase tracking-wider text-pale/60">Favorite Project</dt><dd class="mt-1 font-display text-base font-bold text-pale">Log Beat (Interactive Photobooth)</dd></div>
+            <div class="py-3"><dt class="text-xs font-bold uppercase tracking-wider text-pale/60">Biggest Lesson</dt><dd class="mt-1 text-pale/85">Behind every polished interface is heavy logic, teamwork, and iteration.</dd></div>
+            <div class="py-3"><dt class="text-xs font-bold uppercase tracking-wider text-pale/60">3rd-Year Goal</dt><dd class="mt-1 text-pale/85">Build an interactive, user-focused system blending creativity and utility.</dd></div>
+          </dl>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer class="border-t border-steel bg-deep text-pale">
+    <div class="mx-auto max-w-6xl px-5 py-12">
+      <div class="grid gap-8 border-b border-steel/60 pb-8 md:grid-cols-12 md:items-start">
+        <div class="md:col-span-5">
+          <a href="#hero" class="inline-flex items-center gap-3 font-display text-lg font-extrabold text-pale">
+            <span class="grid h-7 w-7 place-items-center bg-aqua text-xs font-extrabold text-deep" aria-hidden="true">bes</span>
+            BES.CODES
+          </a>
+          <p class="mt-3 max-w-xs text-sm text-pale/70">Clean, responsive web design and development built with purpose and sharp attention to detail.</p>
+        </div>
+        <div class="md:col-span-3">
+          <h3 class="text-xs font-bold uppercase tracking-widest text-aqua">Navigation</h3>
+          <ul class="mt-3 grid grid-cols-2 gap-x-4 gap-y-2 text-sm text-pale/80">
+            <li><a class="hover:text-aqua" href="#hero">Home</a></li>
+            <li><a class="hover:text-aqua" href="#video">Intro</a></li>
+            <li><a class="hover:text-aqua" href="#about">About</a></li>
+            <li><a class="hover:text-aqua" href="#skills">Skills</a></li>
+            <li><a class="hover:text-aqua" href="#projects">Projects</a></li>
+            <li><a class="hover:text-aqua" href="#contact">Contact</a></li>
+            <li><a class="hover:text-aqua" href="#exhibit">Exhibit</a></li>
+          </ul>
+        </div>
+        <div class="md:col-span-4">
+          <h3 class="text-xs font-bold uppercase tracking-widest text-aqua">Direct contact</h3>
+          <ul class="mt-3 space-y-2 text-sm text-pale/80">
+            <li><a class="font-medium text-pale hover:text-aqua" href="mailto:andreibesa99@gmail.com">andreibesa99@gmail.com</a></li>
+            <li><a class="hover:text-aqua" href="https://github.com/GianAndreiBesa" target="_blank" rel="noopener">github.com/GianAndreiBesa</a></li>
+            <li class="text-pale/60">Philippines &middot; UTC+8</li>
+          </ul>
+        </div>
+      </div>
+      <div class="mt-6 flex flex-wrap items-center justify-between gap-4 text-xs text-pale/60">
+        <p>Designed &amp; built by <span class="font-medium text-pale">Gian Andrei D. Besa</span> &copy; 2026</p>
+        <a href="#hero" class="font-bold uppercase tracking-wider text-aqua hover:text-pale">Back to top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
